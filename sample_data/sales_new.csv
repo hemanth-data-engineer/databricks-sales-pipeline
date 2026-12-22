@@ -1,0 +1,4 @@
+order_id,order_date,product,category,region,quantity,price
+100001,2026-12-14,Laptop,Electronics,Hyderabad,1,55000
+100002,2026-12-14,Watch,Fashion,Bangalore,2,4999
+100003,2026-12-14,Rice,Grocery,Chennai,3,1200
